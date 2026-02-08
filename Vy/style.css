@@ -1,0 +1,158 @@
+:root {
+  --primary: #ff4d6d;
+  --pink: #ffccd5;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: #0b0d17;
+  font-family: "Quicksand", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.script-font {
+  font-family: "Dancing Script", cursive;
+}
+
+/* Card mờ ảo */
+.glass-card {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  width: 90%;
+  max-width: 350px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 20px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--primary);
+  color: white;
+  text-align: center;
+  outline: none;
+  font-size: 1.1rem;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px var(--primary);
+}
+
+/* Album ảnh */
+#main-content {
+  display: none;
+  opacity: 0;
+  z-index: 5;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  transition: 1.5s;
+}
+
+.album {
+  position: relative;
+  height: 350px;
+  width: 100%;
+  max-width: 600px;
+}
+.pic {
+  position: absolute;
+  background: white;
+  padding: 10px 10px 30px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.6);
+  width: 140px;
+  transition: 0.4s;
+}
+.pic img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+}
+
+/* Vị trí ảnh xéo xéo cho đẹp */
+.p1 {
+  left: 5%;
+  top: 10%;
+  transform: rotate(-12deg);
+}
+.p2 {
+  left: 28%;
+  top: 5%;
+  transform: rotate(8deg);
+}
+.p3 {
+  left: 50%;
+  top: 15%;
+  transform: rotate(-5deg);
+  z-index: 2;
+}
+.p4 {
+  left: 72%;
+  top: 10%;
+  transform: rotate(12deg);
+}
+.p5 {
+  left: 38%;
+  top: 45%;
+  transform: rotate(-10deg);
+  z-index: 3;
+}
+.pic:hover {
+  transform: scale(1.3) rotate(0deg);
+  z-index: 100;
+}
+
+.text-box {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+  padding: 0 20px;
+}
+.title {
+  font-size: 3rem;
+  color: var(--pink);
+  margin-bottom: 15px;
+}
+#message {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 500px;
+}
+.signature {
+  margin-top: 15px;
+  font-style: italic;
+  color: var(--pink);
+}

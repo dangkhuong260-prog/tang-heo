@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gửi Vy ❤️</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <audio id="music" loop>
+      <source src="c:\hocC++\Vy\nhac.mp3.mp3" type="audio/mpeg" />
+    </audio>
+
+    <canvas id="starCanvas"></canvas>
+
+    <div id="login-screen">
+      <div class="glass-card">
+        <h2 class="script-font">Chào công chúa!</h2>
+        <p>Nhập tên em để mở quà nhé</p>
+        <input type="text" id="nameInp" placeholder="Tên em là..." />
+        <button onclick="checkName()">Mở quà ❤️</button>
+        <p id="error" style="color: #ff4d6d; display: none; margin-top: 10px">
+          Hong đúng rồi bé ơi!
+        </p>
+      </div>
+    </div>
+
+    <div id="main-content">
+      <div class="album">
+        <div class="pic p1"><img src="c:\hocC++\Vy\1.jpg.jpg" /></div>
+        <div class="pic p2"><img src="c:\hocC++\Vy\2.jpg.jpg" /></div>
+        <div class="pic p3"><img src="c:\hocC++\Vy\3.jpg.jpg" /></div>
+        <div class="pic p4"><img src="c:\hocC++\Vy\4.jpg.jpg" /></div>
+        <div class="pic p5"><img src="c:\hocC++\Vy\5.jpg.jpg" /></div>
+      </div>
+      <div class="text-box">
+        <h1 class="title script-font">Happy Valentine's Day!</h1>
+        <p id="message"></p>
+        <p class="signature">Yêu Vy nhất trên đời ❤️</p>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
